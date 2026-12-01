@@ -2447,12 +2447,6 @@ summary:focus-visible {
   box-shadow: none;
 }
 
-.sense-head {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-}
-
 .sense-number {
   display: inline-flex;
   align-items: center;
@@ -2466,7 +2460,8 @@ summary:focus-visible {
   color: var(--panel);
   font-size: 14px;
   font-weight: 700;
-  flex: none;
+  font-variant-numeric: tabular-nums;
+  flex-shrink: 0;
 }
 
 .definition {
@@ -2514,8 +2509,7 @@ summary:focus-visible {
   align-items: center;
   gap: 10px;
   padding: 13px 18px;
-  font-size: 0.78rem;
-  font-weight: 600;
+  margin: 0;
   line-height: 1.4;
   color: var(--blue);
   list-style: none;
